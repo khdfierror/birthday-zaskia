@@ -17,14 +17,14 @@ export const siteContent = {
     description:
       'Aku bikin halaman kecil ini khusus buat kamu. Isinya sederhana, tapi setiap bagian di dalamnya aku pilih dan aku tulis dengan tulus.',
     primaryCta: {
-      label: 'Lihat galeri kita',
+      label: 'Lihat galeri',
       href: '#gallery',
     },
     secondaryCta: {
       label: 'Baca suratnya',
       href: '#letter',
     },
-    highlights: ['2 bulan yang terasa hangat', '3 foto pilihan', 'Satu ucapan spesial'],
+    highlights: ['For u Sayangg', 'I Lovee uu so much💛', 'hehe'],
   },
   intro: {
     eyebrow: 'Sedikit hadiah untuk kamu',
@@ -48,7 +48,7 @@ export const siteContent = {
   },
   gallery: {
     eyebrow: 'Tiga foto pilihan',
-    title: 'Aku pilih beberapa potret yang paling enak dilihat berulang-ulang.',
+    title: 'Aku pilih beberapa foto kamu yang paling lucuuu.',
     description:
       'Nggak perlu banyak. Cukup beberapa foto yang paling mewakili kamu, lalu aku susun jadi satu bagian kecil yang manis di halaman ini.',
   },
